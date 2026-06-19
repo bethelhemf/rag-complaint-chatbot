@@ -1,0 +1,11 @@
+$gitignoreContent = @"
+venv/
+data/
+vector_store/
+__pycache__/
+*.csv
+*.faiss
+*.pkl
+*.zip
+"@
+$gitignoreContent | Out-File -FilePath ".gitignore" -Encoding utf8
